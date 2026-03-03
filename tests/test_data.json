@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Pothole on Main Street",
+    "description": "Large pothole near the intersection of Main and Oak, approximately 2 feet wide and 6 inches deep. Hazardous for cyclists.",
+    "category": "roads",
+    "priority": "high",
+    "citizen_name": "Jane Smith",
+    "citizen_email": "jane.smith@example.com",
+    "address": "123 Main Street at Oak Avenue, Anytown, ST 12345",
+    "phone": "555-123-4567"
+  },
+  {
+    "title": "Streetlight Outage on Elm Drive",
+    "description": "Three consecutive streetlights are out on Elm Drive between 5th and 7th Street. Area is very dark at night and feels unsafe.",
+    "category": "utilities",
+    "priority": "medium",
+    "citizen_name": "Robert Johnson",
+    "citizen_email": "r.johnson@example.com",
+    "address": "500 Elm Drive, Anytown, ST 12345",
+    "phone": "555-987-6543"
+  },
+  {
+    "title": "Fallen Tree in Riverside Park",
+    "description": "A large oak tree has fallen across the main walking trail in Riverside Park after last night's storm. Trail is completely blocked.",
+    "category": "parks",
+    "priority": "high",
+    "citizen_name": "Maria Garcia",
+    "citizen_email": "m.garcia@example.com",
+    "address": "Riverside Park, North Trail Entrance, Anytown, ST 12345",
+    "phone": null
+  },
+  {
+    "title": "Overflowing Trash Bins at City Square",
+    "description": "The public trash bins at City Square have not been emptied in over a week. Trash is overflowing onto the sidewalk and attracting pests.",
+    "category": "sanitation",
+    "priority": "medium",
+    "citizen_name": "David Chen",
+    "citizen_email": "d.chen@example.com",
+    "address": "City Square, Downtown, Anytown, ST 12345",
+    "phone": "555-456-7890"
+  },
+  {
+    "title": "Water Main Leak on 4th Avenue",
+    "description": "Water is bubbling up from the street on 4th Avenue near the library. The leak appears to be getting worse and water is flowing into the storm drain.",
+    "category": "utilities",
+    "priority": "critical",
+    "citizen_name": "Sarah Williams",
+    "citizen_email": "s.williams@example.com",
+    "address": "401 4th Avenue, near Public Library, Anytown, ST 12345",
+    "phone": "555-321-9876"
+  }
+]
